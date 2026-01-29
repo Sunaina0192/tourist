@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Shimla",
+    "title": "The Queen Of Hills",
+    "description": "Shimla is famous for colonial architecture, Mall Road, and the Ridge.",
+    "location": "Shimla, Himachal Pradesh, India",
+    "image": "https://www.clubmahindra.com/blog/media/section_images/shuttersto-026b0fa609daf35.jpg"
+  },
+  {
+    "id": 2, 
+    "name": "Manali",
+    "title": "Valley of The Gods",
+    "description": "Manali is a high-altitude Himalayan resort town known for adventure and snow.",
+    "location": "Manali, Himachal Pradesh, India",
+    "image": "https://www.honeymoonpackagesmanali.org/uploads/8/2/6/1/8261259/solang-valley-manali.jpeg"
+  },
+  {
+    "id": 3,
+    "name": "McLeodganj",
+    "title": "",
+    "description": "McLeodganj is known for Tibetan culture, monasteries, and the Dalai Lama's residence.",
+    "location": "McLeodganj, Himachal Pradesh, India",
+    "image": "https://www.holidify.com/images/cmsuploads/compressed/1(1)_20180112200618.jpeg"
+  },
+  {
+    "id": 4,
+    "name": "Dalhousie",
+    "title": "Gateway to The Chambal District",
+    "description": "Dalhousie offers pine-clad valleys and colonial-era architecture.",
+    "location": "Dalhousie, Himachal Pradesh, India",
+    "image": "https://hblimg.mmtcdn.com/content/hubble/img/dalhousie/mmt/activities/t_ufs/m_activities_dalhousie_khajjiar_l_378_569.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Kasauli",
+    "title": "",
+    "description": "A peaceful hill station with colonial buildings and tranquil nature trails.",
+    "location": "Kasauli, Himachal Pradesh, India",
+    "image": "https://blog.explurger.com/wp-content/uploads/2024/08/Heritage-Walk-in-Kasauli-1.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Spiti Valley",
+    "title": "The Middle Land",
+    "description": "Spiti Valley is a cold desert with monasteries, trekking, and stunning views.",
+    "location": "Spiti Valley, Himachal Pradesh, India",
+    "image": "https://www.clubmahindra.com/blog/media/section_images/spiti-desk-21b66de45aeb22e.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Kasol",
+    "title": "Mini Israel Of India",
+    "description": "A backpacker hub in Parvati Valley known for cafes, trails, and rivers.",
+    "location": "Kasol, Himachal Pradesh, India",
+    "image": "https://www.adotrip.com/public/images/areas/5f217d681ffd2-Kasol%20Sight%20Seeing%20Tour.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Khajjiar",
+    "title": "Mini Switzerland Of India",
+    "description": "Khajjiar features green meadows, a lake, and pine forests.",
+    "location": "Khajjiar, Himachal Pradesh, India",
+    "image": "https://www.holidify.com/images/cmsuploads/compressed/Khajjiar-Top-10-Places-to-visit_20210615144420.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Solan",
+    "title": "Mushroom City Of India",
+    "description": "Solan is known for mushroom farming and peaceful scenery.",
+    "location": "Solan, Himachal Pradesh, India",
+    "image": "https://th.bing.com/th/id/R.efcbd55704f078349d33ad6d0b900ac2?rik=mzXmj4HXb6xT5g&riu=http%3a%2f%2findiatouristspots.weebly.com%2fuploads%2f7%2f9%2f4%2f2%2f79421790%2fshoolini-mata-temple-solan-himachal-pradesh.jpg&ehk=GVVslHLQzhTKZIIxQfORnBPpA81JFbcQtWAqq2G1W%2b4%3d&risl=&pid=ImgRaw&r=0"
+  },
+  {
+    "id": 10,
+    "name": "Kinnaur",
+    "title": "Baspa Valley",
+    "description": "Kinnaur is known for its apple orchards, rivers, and snow-covered peaks.",
+    "location": "Kinnaur, Himachal Pradesh, India",
+    "image": "https://www.todaystraveller.net/wp-content/uploads/2023/02/Age-Old-Gompa-as-viewed-from-the-Crown-Jewel-of-Kinnaur-1-1024x768.jpeg"
+  }
+]
